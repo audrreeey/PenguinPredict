@@ -1,0 +1,6 @@
+{
+  "sklearn_version": "1.10.0",
+  "species_accuracy": 1.0,
+  "mass_mae": 196.2,
+  "mass_r2": 0.8962
+}
